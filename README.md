@@ -1,78 +1,36 @@
+<p align="center">
+  <img src="docs/hero.svg" alt="LinkedIn Banner Designer on a laptop: typing the title Built my first Android app updates the 1200 by 627 banner live; a screenshot from the phone drops into the banner's phone mockup; the template changes from Classic Split to Neon Glow to Terminal Code; Download Full PNG makes a 2x PNG that lands in Downloads" width="100%">
+</p>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=LinkedIn%20Banner%20Designer&fontSize=48&fontColor=fff&animation=twinkling&fontAlignY=38&desc=Design%20%7C%20Customize%20%7C%20Export%20Professional%20LinkedIn%20Banners&descAlignY=62&descColor=fff" />
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6CF7FF&center=true&vCenter=true&width=750&lines=🎨+Design+Professional+LinkedIn+Banners;📱+28%2B+Unique+Templates+with+Different+Layouts;📸+Multi+Screenshot+Support+(1%2F2%2F3+Phones);⬇️+Export+as+High-Quality+PNG+(1200×627);🎭+6+Design+Overlays+—+Vignette%2C+Waves%2C+Mockups;🧩+16+Reusable+Components+—+Polaroid%2C+Laptop%2C+Glass;⚡+Zero+Dependencies+—+Pure+HTML%2C+CSS+%26+JS;🎯+Quick+App+Swap+Presets+Built+In)](https://git.io/typing-svg)
-
-<br/>
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
-[![Stars](https://img.shields.io/github/stars/atanucsejgec/LinkedIn_Banner_Designer?style=for-the-badge&color=yellow)](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/stargazers)
-[![Issues](https://img.shields.io/github/issues/atanucsejgec/LinkedIn_Banner_Designer?style=for-the-badge&color=red)](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/atanucsejgec/LinkedIn_Banner_Designer?style=for-the-badge&color=green)](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/commits)
-[![Website](https://img.shields.io/badge/🌐_Live_Demo-Visit_Now-6CF7FF?style=for-the-badge)](https://atanucsejgec.github.io/LinkedIn_Banner_Designer/)
+[![html2canvas](https://img.shields.io/badge/html2canvas-PNG_Export-0A66C2?style=for-the-badge)](https://html2canvas.hertzen.com/)
+[![Templates](https://img.shields.io/badge/Templates-30-FF4FD8?style=for-the-badge)](https://atanu.tech/LinkedIn_Banner_Designer/)
 
-<br/>
+**LinkedIn Banner Designer: make LinkedIn post banners for your projects in minutes. Pick one of 30 templates, type your text, drop in app screenshots and download a sharp 1200×627 PNG, all in your browser**
 
-> 🎨 **LinkedIn Banner Designer** is a powerful, browser-based design tool that lets you create stunning, professional LinkedIn post banners — with **28+ unique templates**, **16 reusable components**, **6 design overlays**, **multi-screenshot phone mockups**, **live editing**, and **one-click PNG export** at perfect 1200×627 resolution. No design skills required.
+<a href="https://atanu.tech/LinkedIn_Banner_Designer/"><img src="docs/website.svg" alt="Visit the LinkedIn Banner Designer website" width="266"></a>
 
-<br/>
-
-[🌐 Live Demo](https://atanucsejgec.github.io/LinkedIn_Banner_Designer/) &bull; [🚀 Getting Started](#️-getting-started) &bull; [✨ Features](#-features) &bull; [📐 Templates](#-templates) &bull; [📁 Structure](#-project-structure) &bull; [🤝 Contribute](#-contributing)
+[🌐 Visit Website](https://atanu.tech/LinkedIn_Banner_Designer/) • [🐛 Report Bug](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/issues/new) • [💡 Request Feature](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/issues/new)
 
 </div>
 
 ---
 
-## 📖 Table of Contents
+## ✨ Features
 
-- [📖 Table of Contents](#-table-of-contents)
-- [📌 About](#-about)
-- [🎯 Why LinkedIn Banner Designer?](#-why-linkedin-banner-designer)
-- [📸 Screenshots](#-screenshots)
-  - [🖥️ Designer Interface](#️-designer-interface)
-  - [📐 Template Gallery](#-template-gallery)
-  - [📱 Multi-Screenshot Templates](#-multi-screenshot-templates)
-- [✨ Features](#-features)
-- [📐 Templates](#-templates)
-  - [➕ Adding More Templates](#-adding-more-templates)
-  - [🧩 Adding Components](#-adding-components)
-  - [🎭 Adding Overlays](#-adding-overlays)
-- [🛠️ Tech Stack](#️-tech-stack)
-- [🏗️ Architecture](#️-architecture)
-  - [📐 Application Flow](#-application-flow)
-  - [🔄 Render Pipeline](#-render-pipeline)
-  - [🧩 Template Data Contract](#-template-data-contract)
-- [⚙️ Getting Started](#️-getting-started)
-  - [Prerequisites](#prerequisites)
-  - [Quick Start](#quick-start)
-  - [🔧 Optional: Local Server](#-optional-local-server)
-- [📁 Project Structure](#-project-structure)
-- [🗺️ Roadmap](#️-roadmap)
-- [🤝 Contributing](#-contributing)
-  - [📋 Contribution Guidelines](#-contribution-guidelines)
-- [👥 Contributors](#-contributors)
-- [📄 License](#-license)
-- [📬 Contact](#-contact)
-  - [⭐ If this tool helps you create better LinkedIn posts, please give it a star! ⭐](#-if-this-tool-helps-you-create-better-linkedin-posts-please-give-it-a-star-)
+### 📐 30 templates
 
----
+<p align="center"><img src="docs/templates.svg" alt="Eight of the 30 templates with the same title: Classic Split, Neon Glow, Terminal Code, Stats Cards, Polaroid Stack, Glassmorphism Trio, Magazine Cover and GitHub Project Showcase" width="100%"></p>
 
-## 📌 About
+### ⬇️ Export
 
-**LinkedIn Banner Designer** is a fully client-side web application for designing professional LinkedIn post banners without any design software. It ships with **28+ handcrafted templates**, **16 reusable components**, and **6 composable design overlays**, each template with a unique layout, color scheme, and screenshot arrangement — from classic split layouts to neon glow, GitHub project showcase, magazine cover, orbit rings, and more.
+<p align="center"><img src="docs/export.svg" alt="Download Full PNG saves the banner at 2x (2400 by 1254); Copy to Clipboard puts the PNG on the clipboard for Canva; Export as Layers downloads banner-full.png and one PNG per element" width="100%"></p>
 
-Built with **vanilla HTML, CSS, and JavaScript** and architected into clean, modular files, it's lightweight, fast, and works entirely in your browser. Just open `index.html` and start designing.
-
----
-
-## 🎯 Why LinkedIn Banner Designer?
+### 🎯 Why LinkedIn Banner Designer?
 
 <table>
   <tr>
@@ -127,36 +85,7 @@ Built with **vanilla HTML, CSS, and JavaScript** and architected into clean, mod
   </tr>
 </table>
 
----
-
-## 📸 Screenshots
-
-> 💡 A dark-themed, professional designer interface with live canvas preview.
-
-<div align="center">
-
-### 🖥️ Designer Interface
-
-<!-- Replace with actual screenshots after upload -->
-<img alt="Designer Interface" src="https://github.com/user-attachments/assets/f654406e-3d6c-4636-982c-debafc06fe98" />
-
-<br/><br/>
-
-### 📐 Template Gallery
-
-<img alt="Template Gallery" src="https://github.com/user-attachments/assets/2799cce0-20d0-4b47-ba27-e00ba282da9b" />
-
-<br/><br/>
-
-### 📱 Multi-Screenshot Templates
-
-<img alt="Multi Screenshot" src="https://github.com/user-attachments/assets/add54be3-317f-41af-8f76-a4ed0c39c064" />
-
-</div>
-
----
-
-## ✨ Features
+### 🧰 Everything it does
 
 <table>
   <tr>
@@ -239,9 +168,297 @@ Built with **vanilla HTML, CSS, and JavaScript** and architected into clean, mod
 
 ---
 
-## 📐 Templates
+## 📲 Setup
 
-All 28 templates have unique layouts, styles, and screenshot arrangements:
+Nothing to install: open the [website](https://atanu.tech/LinkedIn_Banner_Designer/). To run your own copy:
+
+```bash
+git clone https://github.com/atanucsejgec/LinkedIn_Banner_Designer.git
+cd LinkedIn_Banner_Designer
+```
+
+Any modern browser (Chrome 90+, Firefox 88+, Edge 90+, Safari 14+). No Node.js, npm or build tools.
+
+---
+
+## 🛠️ Build / Run
+
+No build step. Open `index.html`, or serve the folder (better for loading screenshots without CORS trouble):
+
+```bash
+python -m http.server 8080    # then open http://localhost:8080
+# or
+npx serve .
+```
+
+`node check.js` counts the templates and components.
+
+---
+
+## 🏗️ Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark)](https://skillicons.dev)
+
+</div>
+
+| Category | Technology |
+|
+
+---
+
+## 🗺️ Architecture
+
+LinkedIn Banner Designer uses a clean **multi-file modular architecture** with clear separation of concerns. No frameworks, no bundlers — just organized vanilla JavaScript.
+
+### 📐 Application Flow
+
+```mermaid
+graph TB
+    subgraph UI["🎨 UI Layer"]
+        HTML[index.html]
+        CSS_MAIN[css/main.css]
+        CSS_PANEL[css/panel.css]
+        CSS_BANNER[css/banner.css]
+        CSS_OVERLAYS[css/overlays.css]
+    end
+
+    subgraph Logic["⚡ JavaScript Modules"]
+        APP[app.js - State and Init]
+        UI_JS[ui.js - Tabs Zoom Modals]
+        EDITOR[editor.js - Content and Design]
+        MEDIA[media.js - Screenshot Slots]
+        EXPORT[export.js - PNG Download]
+        PRESETS[presets.js - App Presets]
+    end
+
+    subgraph Templates["📐 Template Engine"]
+        TMPL["templates/templates.js - 24 Template Definitions"]
+        PHONE[phoneMockup helper function]
+    end
+
+    subgraph Components["🧩 Component System"]
+        LOADER[component-loader.js - Registry]
+        COMP_CARDS["16 Components - Polaroid, Laptop, Glass, Browser, CodeSnippet, StatCounter, ActivityBar, ..."]
+    end
+
+    subgraph Overlays["🎭 Overlay System"]
+        OV_MGR[overlay-manager.js - Registry and UI]
+        OV_PLUGINS["6 Overlays - Vignette, DotGrid, Corners, Wave, Photo, ComputerMockup"]
+    end
+
+    subgraph Output["📤 Output"]
+        CANVAS[bannerCanvas - Live HTML Render]
+        PNG[1200x627 PNG Download]
+    end
+
+    HTML --> Logic
+    HTML --> Templates
+    HTML --> Components
+    HTML --> Overlays
+    APP --> UI_JS
+    APP --> EDITOR
+    APP --> MEDIA
+    APP --> EXPORT
+    APP --> PRESETS
+    EDITOR --> TMPL
+    TMPL --> CANVAS
+    TMPL --> PHONE
+    TMPL --> COMP_CARDS
+    LOADER --> COMP_CARDS
+    OV_MGR --> OV_PLUGINS
+    OV_MGR --> CANVAS
+    EXPORT --> PNG
+```
+
+### 🔄 Render Pipeline
+
+```mermaid
+sequenceDiagram
+    participant User as 👤 User
+    participant Panel as 📝 Control Panel
+    participant Editor as ⚡ editor.js
+    participant Template as 📐 templates.js
+    participant Canvas as 🖼️ #bannerCanvas
+    participant Export as ⬇️ export.js
+
+    User->>Panel: Edit content / design / media
+    Panel->>Editor: oninput / onchange events
+    Editor->>Editor: collectState() + collectColors()
+    Editor->>Template: renderBanner(data)
+    Template->>Template: Find active template
+    Template->>Template: template.render(data) → HTML string
+    Template->>Canvas: innerHTML = rendered HTML
+    Canvas->>User: Live visual update ✅
+
+    User->>Export: Click Download PNG
+    Export->>Canvas: html2canvas(bannerCanvas, scale:2)
+    Export->>User: 1200×627 PNG downloaded ⬇️
+```
+
+### 🧩 Template Data Contract
+
+```mermaid
+graph LR
+    subgraph STATE["data.state"]
+        S1[badge]
+        S2[h1 and h2]
+        S3[subtitle]
+        S4[features array]
+        S5[badges array]
+        S6[github and author]
+        S7[lifeStages]
+    end
+
+    subgraph COLORS["data.colors"]
+        C1[bg1 and bg2]
+        C2[gradDir]
+        C3[a1 and a2]
+        C4[hl highlight]
+    end
+
+    subgraph MEDIA["data.media"]
+        M1[screenshots - 0 to 2]
+        M2[phoneW - width in px]
+        M3[phoneTilt - degrees]
+        M4[glowOpacity - 0 to 100]
+    end
+
+    subgraph SIZES["data.sizes"]
+        P1[hs - headline font size]
+        P2[ss - subtitle font size]
+        P3[fs - feature font size]
+    end
+
+    subgraph OUTPUT["render output"]
+        HTML_OUT[HTML string injected into bannerCanvas]
+    end
+
+    STATE --> HTML_OUT
+    COLORS --> HTML_OUT
+    MEDIA --> HTML_OUT
+    SIZES --> HTML_OUT
+```
+
+---
+
+## 📁 Project Structure
+
+```
+LinkedIn_Banner_Designer/
+│
+├── 📄 index.html                    # Main HTML — all panels, tabs, controls
+│
+├── 📂 css/
+│   ├── 🎨 main.css                  # Core layout, nav, buttons, modal, zoom
+│   │                                 # • CSS custom properties (dark theme)
+│   │                                 # • Main grid layout (panel + canvas)
+│   │                                 # • Button variants, notifications
+│   │                                 # • Canvas area & status bar
+│   │
+│   ├── 🎨 panel.css                 # Left panel UI components
+│   │                                 # • Tabs, form inputs, toggles, ranges
+│   │                                 # • Color pickers, screenshot slots
+│   │                                 # • Feature list, badge list
+│   │                                 # • Template grid & saved design cards
+│   │
+│   ├── 🎨 banner.css                # Shared banner canvas styles
+│   │                                 # • Phone mockup frame & screen
+│   │                                 # • Glow blobs, sparkle animations
+│   │                                 # • Tech badges, stat boxes, grid cards
+│   │                                 # • Code block, terminal, diagonal clips
+│   │
+│   └── 🎨 overlays.css              # Overlay panel & layer styles
+│                                     # • Overlay card UI (toggle, controls)
+│                                     # • Overlay categories & file upload
+│                                     # • Preview offset slider bar
+│
+├── 📂 js/
+│   ├── ⚡ app.js                    # Global state (AppState), boot, keyboard
+│   │                                 # • AppState: features, badges, screenshots
+│   │                                 # • DOMContentLoaded init sequence
+│   │                                 # • Ctrl+S/D/+/-/0 shortcuts
+│   │                                 # • saveDesign / loadSaved / deleteSaved
+│   │                                 # • resetToDefault
+│   │
+│   ├── ⚡ ui.js                     # UI chrome controls
+│   │                                 # • switchTab() — tab navigation
+│   │                                 # • zoom() / fitToScreen() / applyZoom()
+│   │                                 # • showNotification() with auto-dismiss
+│   │                                 # • showPreview() / closeModal()
+│   │                                 # • buildTemplateGrid() — renders cards
+│   │                                 # • applyTemplate() — switches template
+│   │
+│   ├── ⚡ editor.js                 # Content & design editing
+│   │                                 # • collectState() — reads all form inputs
+│   │                                 # • collectColors() — reads color pickers
+│   │                                 # • renderBanner() — triggers template render
+│   │                                 # • updateBanner() / updateDesign()
+│   │                                 # • syncColor() — hex ↔ color picker sync
+│   │                                 # • renderFeatureList() / addFeature()
+│   │                                 # • renderBadgeList() / addBadge()
+│   │                                 # • applyTheme() — 6 preset color themes
+│   │
+│   ├── ⚡ media.js                  # Screenshot slot management
+│   │                                 # • buildScreenshotSlots() — renders 3 slots
+│   │                                 # • updateScreenshotSlots(count)
+│   │                                 # • handleSlotUpload() — FileReader → dataUrl
+│   │                                 # • removeSlot() — clears slot & re-renders
+│   │
+│   ├── ⚡ export.js                 # PNG export pipeline
+│   │                                 # • downloadBanner() — triggers download
+│   │                                 # • showPreview() — preview modal
+│   │                                 # • generateCanvas() — html2canvas wrapper
+│   │                                 # •  scale:2 for 2× resolution output
+│   │
+│   └── ⚡ presets.js                # Quick app swap presets
+│                                     # • APP_PRESETS — 5 app presets defined
+│                                     # • buildPresetButtons() — renders buttons
+│                                     # • loadPreset(key) — fills all form fields
+│
+└── 📂 templates/
+    │
+    ├── 📐 templates.js              # ← ADD MORE TEMPLATES HERE
+    │                                 # • TEMPLATES[] array — 28 template objects
+    │                                 # • phoneMockup() shared helper function
+    │                                 # • shiftHue() color utility
+    │                                 # • Each template: id, name, tag,
+    │                                 #   screenshots count, thumb, render()
+    │
+    ├── 📂 components/               # 🧩 Reusable template components
+    │   ├── component-loader.js      # Central registry (registerComponent)
+    │   ├── polaroid-card.js/.css    # Photo card with white border & shadow
+    │   ├── laptop-frame.js/.css     # Laptop device frame mockup
+    │   ├── glass-card.js/.css       # Frosted glassmorphism card
+    │   ├── browser-window.js/.css   # Browser window with traffic lights
+    │   ├── code-snippet-card.js/.css # Syntax-highlighted code block
+    │   ├── stat-counter-row.js/.css # Stat counters (stars, forks, etc.)
+    │   └── github-activity-bar.js/.css # GitHub commit activity bar chart
+    │
+    └── 📂 overlays/                 # 🎭 Composable design overlays
+        ├── overlay-manager.js       # Central registry & UI builder
+        ├── vignette.js              # Dark vignette edge effect
+        ├── dot-grid.js              # Dot grid pattern overlay
+        ├── corner-accents.js        # Corner brackets / dots / crosses
+        ├── wave-divider.js          # Wave / curve / zigzag / slant divider
+        ├── photo-frame.js           # Photo / logo overlay with positioning
+        └── computer-mockup.js       # Laptop / monitor / browser frame
+```
+
+---
+
+## 🚀 How to Use
+
+1. **Templates** tab: choose a template
+2. **Content** tab: edit the headline, features and badges
+3. **Media** tab: upload your app screenshots (phone mockups)
+4. **Design** tab: colors, gradients and fonts; **Overlays** tab: design overlays
+5. **⬇ Download Full PNG** (1200×627 at 2×), **Copy to Clipboard**, or **Export as Layers** for Canva
+
+### 📐 All templates
+
+The templates have unique layouts, styles, and screenshot arrangements:
 
 <table>
   <thead>
@@ -424,7 +641,7 @@ All 28 templates have unique layouts, styles, and screenshot arrangements:
   </tbody>
 </table>
 
-### ➕ Adding More Templates
+#### ➕ Adding More Templates
 
 Templates are fully isolated in `templates/templates.js`. To add a new one:
 
@@ -456,7 +673,7 @@ TEMPLATES.push({
 > 💡 Use the shared helper `phoneMockup(src, width, tilt, glow, color)` to render phone mockups consistently across all templates.
 > You can also use registered components like `polaroidCard()`, `laptopFrame()`, `glassCard()`, `browserWindow()`, `codeSnippetCard()`, `statCounterRow()`, and `githubActivityBar()` in your templates.
 
-### 🧩 Adding Components
+#### 🧩 Adding Components
 
 Create a `.js` and `.css` file in `templates/components/`, then register:
 
@@ -474,7 +691,7 @@ registerComponent({
 
 > 💡 The render function is automatically exposed globally — templates can call `myWidget(...)` directly.
 
-### 🎭 Adding Overlays
+#### 🎭 Adding Overlays
 
 Create a `.js` file in `templates/overlays/`, then register:
 
@@ -498,329 +715,23 @@ registerOverlay({
 
 ---
 
-## 🛠️ Tech Stack
+## ❓ FAQ
 
-<div align="center">
+**Q: What size is the PNG?**
+The banner is 1200×627 (LinkedIn's 1.91:1). It is saved at 2×, so the file is 2400×1254. You can also set a custom size.
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,git,github&theme=dark)](https://skillicons.dev)
+**Q: Are my screenshots uploaded?**
+No. Everything, including the PNG export, runs in your browser.
 
-</div>
+**Q: Can I edit the design in Canva?**
+Yes. Use **Copy to Clipboard** and paste, or **Export as Layers** and import each PNG.
 
-<br/>
-
-| Category | Technology |
-|---|---|
-| 🏗️ Structure | HTML5 (Semantic) |
-| 🎨 Styling | Vanilla CSS3 (Custom Properties, Grid, Flexbox, clip-path) |
-| ⚡ Logic | Vanilla JavaScript (ES6+, no frameworks) |
-| 📸 PNG Export | [html2canvas](https://html2canvas.hertzen.com/) v1.4.1 |
-| 📐 Canvas Rendering | Pure HTML/CSS injected into `#bannerCanvas` |
-| 💾 Session Storage | JavaScript in-memory state object |
-| 📦 Dependencies | Zero build tools — single CDN for html2canvas |
+**Q: How do I add my own template?**
+See "Adding More Templates" above, or paste `PROMPT_FOR_AI.md` into an AI chat to generate one.
 
 ---
 
-## 🏗️ Architecture
-
-LinkedIn Banner Designer uses a clean **multi-file modular architecture** with clear separation of concerns. No frameworks, no bundlers — just organized vanilla JavaScript.
-
-### 📐 Application Flow
-
-```mermaid
-graph TB
-    subgraph UI["🎨 UI Layer"]
-        HTML[index.html]
-        CSS_MAIN[css/main.css]
-        CSS_PANEL[css/panel.css]
-        CSS_BANNER[css/banner.css]
-        CSS_OVERLAYS[css/overlays.css]
-    end
-
-    subgraph Logic["⚡ JavaScript Modules"]
-        APP[app.js - State and Init]
-        UI_JS[ui.js - Tabs Zoom Modals]
-        EDITOR[editor.js - Content and Design]
-        MEDIA[media.js - Screenshot Slots]
-        EXPORT[export.js - PNG Download]
-        PRESETS[presets.js - App Presets]
-    end
-
-    subgraph Templates["📐 Template Engine"]
-        TMPL["templates/templates.js - 24 Template Definitions"]
-        PHONE[phoneMockup helper function]
-    end
-
-    subgraph Components["🧩 Component System"]
-        LOADER[component-loader.js - Registry]
-        COMP_CARDS["16 Components - Polaroid, Laptop, Glass, Browser, CodeSnippet, StatCounter, ActivityBar, ..."]
-    end
-
-    subgraph Overlays["🎭 Overlay System"]
-        OV_MGR[overlay-manager.js - Registry and UI]
-        OV_PLUGINS["6 Overlays - Vignette, DotGrid, Corners, Wave, Photo, ComputerMockup"]
-    end
-
-    subgraph Output["📤 Output"]
-        CANVAS[bannerCanvas - Live HTML Render]
-        PNG[1200x627 PNG Download]
-    end
-
-    HTML --> Logic
-    HTML --> Templates
-    HTML --> Components
-    HTML --> Overlays
-    APP --> UI_JS
-    APP --> EDITOR
-    APP --> MEDIA
-    APP --> EXPORT
-    APP --> PRESETS
-    EDITOR --> TMPL
-    TMPL --> CANVAS
-    TMPL --> PHONE
-    TMPL --> COMP_CARDS
-    LOADER --> COMP_CARDS
-    OV_MGR --> OV_PLUGINS
-    OV_MGR --> CANVAS
-    EXPORT --> PNG
-```
-
-### 🔄 Render Pipeline
-
-```mermaid
-sequenceDiagram
-    participant User as 👤 User
-    participant Panel as 📝 Control Panel
-    participant Editor as ⚡ editor.js
-    participant Template as 📐 templates.js
-    participant Canvas as 🖼️ #bannerCanvas
-    participant Export as ⬇️ export.js
-
-    User->>Panel: Edit content / design / media
-    Panel->>Editor: oninput / onchange events
-    Editor->>Editor: collectState() + collectColors()
-    Editor->>Template: renderBanner(data)
-    Template->>Template: Find active template
-    Template->>Template: template.render(data) → HTML string
-    Template->>Canvas: innerHTML = rendered HTML
-    Canvas->>User: Live visual update ✅
-
-    User->>Export: Click Download PNG
-    Export->>Canvas: html2canvas(bannerCanvas, scale:2)
-    Export->>User: 1200×627 PNG downloaded ⬇️
-```
-
-### 🧩 Template Data Contract
-
-```mermaid
-graph LR
-    subgraph STATE["data.state"]
-        S1[badge]
-        S2[h1 and h2]
-        S3[subtitle]
-        S4[features array]
-        S5[badges array]
-        S6[github and author]
-        S7[lifeStages]
-    end
-
-    subgraph COLORS["data.colors"]
-        C1[bg1 and bg2]
-        C2[gradDir]
-        C3[a1 and a2]
-        C4[hl highlight]
-    end
-
-    subgraph MEDIA["data.media"]
-        M1[screenshots - 0 to 2]
-        M2[phoneW - width in px]
-        M3[phoneTilt - degrees]
-        M4[glowOpacity - 0 to 100]
-    end
-
-    subgraph SIZES["data.sizes"]
-        P1[hs - headline font size]
-        P2[ss - subtitle font size]
-        P3[fs - feature font size]
-    end
-
-    subgraph OUTPUT["render output"]
-        HTML_OUT[HTML string injected into bannerCanvas]
-    end
-
-    STATE --> HTML_OUT
-    COLORS --> HTML_OUT
-    MEDIA --> HTML_OUT
-    SIZES --> HTML_OUT
-```
-
----
-
-## ⚙️ Getting Started
-
-### Prerequisites
-
-- ✅ Any modern web browser (Chrome 90+, Firefox 88+, Edge 90+, Safari 14+)
-- ✅ That's it. No Node.js, no npm, no installation needed.
-
-### Quick Start
-
-**1. Clone the repository**
-
-```bash
-git clone https://github.com/atanucsejgec/LinkedIn_Banner_Designer.git
-cd LinkedIn_Banner_Designer
-```
-
-**2. Open in browser**
-
-```bash
-# Windows
-start index.html
-
-# macOS
-open index.html
-
-# Linux
-xdg-open index.html
-```
-
-Or simply **double-click** `index.html` — it works fully offline!
-
-**3. Design your banner**
-
-```
-Step 1 → Go to Templates tab → Choose a template
-Step 2 → Go to Content tab  → Edit your headline, features, badges
-Step 3 → Go to Media tab    → Upload app screenshots
-Step 4 → Go to Design tab   → Customize colors and typography
-Step 5 → Click ⬇ Download PNG → Get your 1200×627 banner!
-```
-
-### 🔧 Optional: Local Server
-
-For best performance with CORS-safe image loading:
-
-```bash
-# Python 3
-python -m http.server 8080
-
-# Node.js
-npx serve .
-
-# PHP
-php -S localhost:8080
-```
-
-Then open `http://localhost:8080` in your browser.
-
----
-
-## 📁 Project Structure
-
-```
-LinkedIn_Banner_Designer/
-│
-├── 📄 index.html                    # Main HTML — all panels, tabs, controls
-│
-├── 📂 css/
-│   ├── 🎨 main.css                  # Core layout, nav, buttons, modal, zoom
-│   │                                 # • CSS custom properties (dark theme)
-│   │                                 # • Main grid layout (panel + canvas)
-│   │                                 # • Button variants, notifications
-│   │                                 # • Canvas area & status bar
-│   │
-│   ├── 🎨 panel.css                 # Left panel UI components
-│   │                                 # • Tabs, form inputs, toggles, ranges
-│   │                                 # • Color pickers, screenshot slots
-│   │                                 # • Feature list, badge list
-│   │                                 # • Template grid & saved design cards
-│   │
-│   ├── 🎨 banner.css                # Shared banner canvas styles
-│   │                                 # • Phone mockup frame & screen
-│   │                                 # • Glow blobs, sparkle animations
-│   │                                 # • Tech badges, stat boxes, grid cards
-│   │                                 # • Code block, terminal, diagonal clips
-│   │
-│   └── 🎨 overlays.css              # Overlay panel & layer styles
-│                                     # • Overlay card UI (toggle, controls)
-│                                     # • Overlay categories & file upload
-│                                     # • Preview offset slider bar
-│
-├── 📂 js/
-│   ├── ⚡ app.js                    # Global state (AppState), boot, keyboard
-│   │                                 # • AppState: features, badges, screenshots
-│   │                                 # • DOMContentLoaded init sequence
-│   │                                 # • Ctrl+S/D/+/-/0 shortcuts
-│   │                                 # • saveDesign / loadSaved / deleteSaved
-│   │                                 # • resetToDefault
-│   │
-│   ├── ⚡ ui.js                     # UI chrome controls
-│   │                                 # • switchTab() — tab navigation
-│   │                                 # • zoom() / fitToScreen() / applyZoom()
-│   │                                 # • showNotification() with auto-dismiss
-│   │                                 # • showPreview() / closeModal()
-│   │                                 # • buildTemplateGrid() — renders cards
-│   │                                 # • applyTemplate() — switches template
-│   │
-│   ├── ⚡ editor.js                 # Content & design editing
-│   │                                 # • collectState() — reads all form inputs
-│   │                                 # • collectColors() — reads color pickers
-│   │                                 # • renderBanner() — triggers template render
-│   │                                 # • updateBanner() / updateDesign()
-│   │                                 # • syncColor() — hex ↔ color picker sync
-│   │                                 # • renderFeatureList() / addFeature()
-│   │                                 # • renderBadgeList() / addBadge()
-│   │                                 # • applyTheme() — 6 preset color themes
-│   │
-│   ├── ⚡ media.js                  # Screenshot slot management
-│   │                                 # • buildScreenshotSlots() — renders 3 slots
-│   │                                 # • updateScreenshotSlots(count)
-│   │                                 # • handleSlotUpload() — FileReader → dataUrl
-│   │                                 # • removeSlot() — clears slot & re-renders
-│   │
-│   ├── ⚡ export.js                 # PNG export pipeline
-│   │                                 # • downloadBanner() — triggers download
-│   │                                 # • showPreview() — preview modal
-│   │                                 # • generateCanvas() — html2canvas wrapper
-│   │                                 # •  scale:2 for 2× resolution output
-│   │
-│   └── ⚡ presets.js                # Quick app swap presets
-│                                     # • APP_PRESETS — 5 app presets defined
-│                                     # • buildPresetButtons() — renders buttons
-│                                     # • loadPreset(key) — fills all form fields
-│
-└── 📂 templates/
-    │
-    ├── 📐 templates.js              # ← ADD MORE TEMPLATES HERE
-    │                                 # • TEMPLATES[] array — 28 template objects
-    │                                 # • phoneMockup() shared helper function
-    │                                 # • shiftHue() color utility
-    │                                 # • Each template: id, name, tag,
-    │                                 #   screenshots count, thumb, render()
-    │
-    ├── 📂 components/               # 🧩 Reusable template components
-    │   ├── component-loader.js      # Central registry (registerComponent)
-    │   ├── polaroid-card.js/.css    # Photo card with white border & shadow
-    │   ├── laptop-frame.js/.css     # Laptop device frame mockup
-    │   ├── glass-card.js/.css       # Frosted glassmorphism card
-    │   ├── browser-window.js/.css   # Browser window with traffic lights
-    │   ├── code-snippet-card.js/.css # Syntax-highlighted code block
-    │   ├── stat-counter-row.js/.css # Stat counters (stars, forks, etc.)
-    │   └── github-activity-bar.js/.css # GitHub commit activity bar chart
-    │
-    └── 📂 overlays/                 # 🎭 Composable design overlays
-        ├── overlay-manager.js       # Central registry & UI builder
-        ├── vignette.js              # Dark vignette edge effect
-        ├── dot-grid.js              # Dot grid pattern overlay
-        ├── corner-accents.js        # Corner brackets / dots / crosses
-        ├── wave-divider.js          # Wave / curve / zigzag / slant divider
-        ├── photo-frame.js           # Photo / logo overlay with positioning
-        └── computer-mockup.js       # Laptop / monitor / browser frame
-```
-
----
-
-## 🗺️ Roadmap
+## 📌 Roadmap
 
 ```mermaid
 graph LR
@@ -949,65 +860,45 @@ git push origin feature/NewTemplate
 
 ---
 
+## 👨‍💻 Developer
+
+<div align="center">
+
+**Atanu Biswas**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atanucsejgec)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atanu-biswas-58aa0b28b/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/atanubiswas7450/)
+
+</div>
+
+---
+
 ## 👥 Contributors
 
 <div align="center">
 
 [![Contributors](https://contrib.rocks/image?repo=atanucsejgec/LinkedIn_Banner_Designer)](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/graphs/contributors)
 
-*Made with [contrib.rocks](https://contrib.rocks)*
-
 </div>
 
 ---
 
-## 📄 License
+## 🙏 Acknowledgements
 
-Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for more information.
-
-```
-MIT License
-
-Copyright (c) 2025 Atanu Biswas
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in
-all copies or substantial portions of the Software.
-```
-
----
-
-## 📬 Contact
-
-<div align="center">
-
-**Atanu Biswas**
-
-[![GitHub](https://img.shields.io/badge/GitHub-atanucsejgec-181717?style=for-the-badge&logo=github)](https://github.com/atanucsejgec)
-[![Project](https://img.shields.io/badge/Project-LinkedIn_Banner_Designer-6CF7FF?style=for-the-badge&logo=linkedin)](https://github.com/atanucsejgec/LinkedIn_Banner_Designer)
-
-📌 **Repository:** [https://github.com/atanucsejgec/LinkedIn_Banner_Designer](https://github.com/atanucsejgec/LinkedIn_Banner_Designer)
-
-🌐 **Live Demo:** [https://atanucsejgec.github.io/LinkedIn_Banner_Designer/](https://atanucsejgec.github.io/LinkedIn_Banner_Designer/)
-
-</div>
+* [html2canvas](https://html2canvas.hertzen.com/), for the PNG export
+* [Canva](https://www.canva.com/), where the layers can be rebuilt
 
 ---
 
 <div align="center">
 
-### ⭐ If this tool helps you create better LinkedIn posts, please give it a star! ⭐
+⭐ If this tool helps you make better LinkedIn posts, please star the repository! ⭐
 
-<br/>
-
-> 🎨 **Design Better. Post Smarter. Grow Faster.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer"/>
+[🌐 Visit Website](https://atanu.tech/LinkedIn_Banner_Designer/) • [🐛 Report Bug](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/issues/new)
 
 </div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A66C2,100:FF4FD8&height=120&section=footer&animation=fadeIn" width="100%"/>
+</p>
