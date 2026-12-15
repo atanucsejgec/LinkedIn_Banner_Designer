@@ -9,6 +9,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![html2canvas](https://img.shields.io/badge/html2canvas-PNG_Export-0A66C2?style=for-the-badge)](https://html2canvas.hertzen.com/)
 [![Templates](https://img.shields.io/badge/Templates-30-FF4FD8?style=for-the-badge)](https://atanu.tech/LinkedIn_Banner_Designer/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 **LinkedIn Banner Designer: make LinkedIn post banners for your projects in minutes. Pick one of 30 templates, type your text, drop in app screenshots and download a sharp 1200×627 PNG, all in your browser**
 
@@ -881,6 +882,12 @@ git push origin feature/NewTemplate
 [![Contributors](https://contrib.rocks/image?repo=atanucsejgec/LinkedIn_Banner_Designer)](https://github.com/atanucsejgec/LinkedIn_Banner_Designer/graphs/contributors)
 
 </div>
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
 
 ---
 
